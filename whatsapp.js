@@ -1,11 +1,14 @@
-/* WhatsApp: troque o número aqui (só dígitos, com 55 e DDD). Vazio = os botões levam para a seção de contato. */
+/* WhatsApp: cada página pode ter número e mensagem próprios em <body data-whatsapp="" data-wa-default="">.
+   Número da clínica: troque o número aqui (só dígitos, com 55 e DDD). Vazio = os botões levam para a seção de contato. */
 window.REVITALE = { whatsapp: '', mensagem: 'Olá! Vim pelo site da Revitale e gostaria de agendar uma avaliação.' };
 (function () {
   var cfg = window.REVITALE;
-  var num = (cfg.whatsapp || '').replace(/\D/g, '');
+  var body = document.body.dataset;
+  var num = (body.whatsapp || cfg.whatsapp || '').replace(/\D/g, '');
+  var padrao = body.waDefault || cfg.mensagem;
   if (!num) return;
   document.querySelectorAll('[data-wa]').forEach(function (a) {
-    var msg = a.getAttribute('data-wa-msg') || cfg.mensagem;
+    var msg = a.getAttribute('data-wa-msg') || padrao;
     a.href = 'https://wa.me/' + num + '?text=' + encodeURIComponent(msg);
     a.target = '_blank';
     a.rel = 'noopener';
