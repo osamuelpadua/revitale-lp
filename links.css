@@ -365,3 +365,10 @@
 }
 
 .links-page .lk-bio { color: var(--texto); }
+
+/* Cabeçalho minimalista: avatar + assinatura pequena, com respiro */
+.links-page .lk-header { padding: 10px 0 6px; gap: 20px; }
+.links-page .lk-logo { width: min(220px, 66%); }
+.links-page .lk-avatar-wrap { width: 104px; height: 104px; min-width: 104px; min-height: 104px; padding: 3px; background: #F4F1EA; border-color: rgba(189, 138, 82, 0.35); }
+.links-page .lk-avatar { width: 98px; height: 98px; min-width: 98px; min-height: 98px; }
+@media (max-width: 480px) { .links-page .lk-logo { width: min(200px, 64%); } }
