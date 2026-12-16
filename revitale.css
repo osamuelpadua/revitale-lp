@@ -92,10 +92,3 @@ input { font-family: 'Montserrat', system-ui, sans-serif; }
 /* a coluna realista do hero era do projeto-base: fica desligada */
 .hero-spine { display: none; }
 
-/* recorte do Ângelo vai até os antebraços: altura menor que a do projeto-base */
-@media (min-width: 821px) {
-  .hero .doctor-img { height: 880px; width: auto; transform: translateX(-26%); }
-}
-@media (min-width: 821px) and (max-width: 1100px) {
-  .hero .doctor-img { height: 700px; }
-}
