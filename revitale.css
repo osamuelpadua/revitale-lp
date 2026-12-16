@@ -225,3 +225,6 @@ input { font-family: 'Montserrat', system-ui, sans-serif; }
 
 /* vídeo 3D da hérnia: proporção dos outros blocos e tom quente da marca */
 .condition-media--video .condition-video { aspect-ratio: 5 / 4; object-fit: cover; filter: sepia(0.3) saturate(0.85) contrast(0.93) brightness(0.98); }
+
+/* sem o anel atrás do profissional: fica só o fundo da clínica */
+.hero--claro .hero-right .hero-ring { display: none; }
