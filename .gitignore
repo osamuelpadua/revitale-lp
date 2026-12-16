@@ -3,3 +3,5 @@ Thumbs.db
 .vercel
 .claude/settings.local.json
 node_modules/
+
+.vercel
