@@ -157,3 +157,68 @@ input { font-family: 'Montserrat', system-ui, sans-serif; }
 .hero-right { clip-path: inset(-100vh -100vw 0 -100vw); }
 /* no celular a faixa sobe 70px sobre o retrato: o corte acompanha */
 @media (max-width: 820px) { .hero-right { clip-path: inset(-100vh -100vw 70px -100vw); } }
+
+/* ===================== HERO CLARO (inspirado no hero do Dr. Vinícius Rosin) =====================
+   Fundo pérola, consultório claro e bem sutil à direita, anel suave atrás do profissional
+   e etiqueta em vidro claro. A faixa "Volte a se movimentar" continua azul. */
+.hero--claro .hero-bg {
+  background:
+    radial-gradient(ellipse 46% 70% at 70% 48%, rgba(207, 162, 113, 0.20), transparent 64%),
+    linear-gradient(165deg, #FAF8F4 0%, #F1EBE1 100%);
+}
+.hero--claro .hero-bg::before {
+  background: linear-gradient(90deg, rgba(250, 248, 244, 0.92) 0%, rgba(250, 248, 244, 0.55) 34%, rgba(250, 248, 244, 0) 56%);
+}
+.hero--claro .hero-bg::after,
+.hero--claro .hero-light { display: none; }
+.hero--claro .hero-ambient { width: 74%; }
+.hero--claro .hero-ambient img { opacity: 0.42; filter: blur(3px) saturate(0.7); object-position: 62% 50%; }
+.hero--claro .hero-right::before { opacity: 0.05; filter: brightness(0.3); }
+
+/* anel atrás do profissional */
+.hero--claro .hero-right .hero-ring {
+  position: absolute; left: 50%; top: 50%; z-index: 0;
+  width: min(600px, 88%); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%;
+  border: 1px solid rgba(189, 138, 82, 0.32);
+  background: radial-gradient(circle at 50% 42%, #E9DCCB 0%, #EFE6DA 45%, rgba(239, 230, 218, 0.5) 70%, rgba(239, 230, 218, 0) 100%);
+  pointer-events: none;
+}
+.hero--claro .hero-right .hero-ring::after {
+  content: ""; position: absolute; inset: -22px; border-radius: 50%;
+  border: 1px solid rgba(189, 138, 82, 0.14);
+}
+.hero--claro .doctor-img { z-index: 1; filter: drop-shadow(0 18px 36px rgba(20, 35, 63, 0.16)) drop-shadow(0 2px 6px rgba(20, 35, 63, 0.08)); }
+.hero--claro .stamp-wrapper { z-index: 2; }
+
+/* texto */
+.hero--claro .hero-left h1 { color: #14233F; }
+.hero--claro .hero-left h1 .gradient-text,
+.hero--claro .gradient-text { -webkit-text-fill-color: #A67640; color: #A67640; }
+.hero--claro .hero-kicker { color: #88633B; }
+.hero--claro .subtext { color: #4A5568; opacity: 1; }
+.hero--claro .crefito { color: #14233F; opacity: 0.55; }
+
+/* etiqueta em vidro claro */
+.hero--claro .hero-sign {
+  background: rgba(255, 255, 255, 0.82);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border: 1px solid rgba(20, 35, 63, 0.08);
+  border-left: 3px solid #BD8A52;
+  box-shadow: 0 20px 40px -24px rgba(20, 35, 63, 0.35);
+}
+.hero--claro .hero-sign-name { color: #14233F; }
+.hero--claro .hero-sign-role { color: #5B6475; }
+
+/* a faixa vira um bloco azul sólido, separando o hero claro do restante */
+.hero--claro .hero-bar.glass {
+  background: linear-gradient(180deg, #14233F 0%, #101D35 100%);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+  box-shadow: none; border-top: 0;
+}
+.hero--claro .hero-bar.glass::before { opacity: 0.5; }
+
+@media (max-width: 820px) {
+  .hero--claro .hero-bg::before { background: linear-gradient(180deg, rgba(250, 248, 244, 0.9) 0%, rgba(250, 248, 244, 0.4) 45%, rgba(250, 248, 244, 0) 70%); }
+  .hero--claro .hero-ambient img { opacity: 0.36; }
+  .hero--claro .hero-right .hero-ring { width: 86%; top: 46%; }
+}
