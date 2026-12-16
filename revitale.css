@@ -222,3 +222,6 @@ input { font-family: 'Montserrat', system-ui, sans-serif; }
   .hero--claro .hero-ambient img { opacity: 0.36; }
   .hero--claro .hero-right .hero-ring { width: 86%; top: 46%; }
 }
+
+/* vídeo 3D da hérnia: proporção dos outros blocos e tom quente da marca */
+.condition-media--video .condition-video { aspect-ratio: 5 / 4; object-fit: cover; filter: sepia(0.3) saturate(0.85) contrast(0.93) brightness(0.98); }
