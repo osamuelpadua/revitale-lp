@@ -150,3 +150,8 @@ input { font-family: 'Montserrat', system-ui, sans-serif; }
   .doctor-img { max-width: 400px; margin-bottom: -10%; }
   .hero-sign { bottom: calc(10% + 44px); }
 }
+
+/* sem máscara na base: a foto segue inteira e é cortada pela faixa de vidro */
+.doctor-img { -webkit-mask-image: none; mask-image: none; }
+/* a foto termina antes do fim do vidro: corta exatamente onde a faixa começa */
+.hero-right { clip-path: inset(-100vh -100vw 0 -100vw); }
