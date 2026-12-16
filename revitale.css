@@ -1,0 +1,101 @@
+/* =====================================================================
+   REVITALE — camada da marca sobre a base (style.css)
+   Paleta: azul #14233F · pérola #F4F1EA · bronze #BD8A52 · bronze escuro #88633B
+   Tipografia: Zodiak (títulos) + Montserrat (texto)
+   ===================================================================== */
+@font-face {
+  font-family: 'Zodiak';
+  src: url('fonts/zodiak.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Zodiak';
+  src: url('fonts/zodiak-italic.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --font-display: 'Montserrat', system-ui, sans-serif;
+  --font-serif: 'Zodiak', Georgia, serif;
+  --white: #FFFFFF;
+}
+
+body,
+button,
+input { font-family: 'Montserrat', system-ui, sans-serif; }
+
+[hidden] { display: none !important; }
+
+/* ---------- Títulos em Zodiak ---------- */
+.hero-left h1,
+.hero-bar-title,
+.treatment-title,
+.card h3,
+.problems-headline,
+.condition-title,
+.reviews-title,
+.reviews-cta-text,
+.profile-title,
+.faq-title,
+.contact-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.hero-left h1 { font-weight: 400; line-height: 1.08; }
+.hero-left h1 .gradient-text,
+.hero .gradient-text {
+  font-style: italic;
+  background: none;
+  -webkit-text-fill-color: #CFA271;
+  color: #CFA271;
+}
+
+.hero-bar-title strong,
+.condition-title strong,
+.reviews-title strong {
+  font-weight: 500;
+  font-style: italic;
+}
+.hero-bar-title strong { color: #CFA271; }
+
+.card h3 { font-weight: 500; }
+.profile-title { font-weight: 400; }
+
+/* kicker, tags e metadados em caixa alta respiram mais */
+.hero-kicker,
+.tagline,
+.condition-tag,
+.reviews-tagline,
+.faq-tagline,
+.contact-tagline,
+.profile-meta,
+.crefito { letter-spacing: 0.16em; }
+
+/* ---------- Hero: ambiente de clínica desfocado (img/hero-ambiente.webp) + recorte do Ângelo ---------- */
+.hero-ambient img { opacity: 0.5; filter: blur(4px) saturate(0.85); }
+
+/* logo do topo com o descritor */
+.logo { height: 56px; width: auto; }
+
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 820px) {
+  .logo { height: 44px; }
+}
+
+/* a coluna realista do hero era do projeto-base: fica desligada */
+.hero-spine { display: none; }
+
+/* recorte do Ângelo vai até os antebraços: altura menor que a do projeto-base */
+@media (min-width: 821px) {
+  .hero .doctor-img { height: 880px; width: auto; transform: translateX(-26%); }
+}
+@media (min-width: 821px) and (max-width: 1100px) {
+  .hero .doctor-img { height: 700px; }
+}
