@@ -228,3 +228,9 @@ input { font-family: 'Montserrat', system-ui, sans-serif; }
 
 /* sem o anel atrás do profissional: fica só o fundo da clínica */
 .hero--claro .hero-right .hero-ring { display: none; }
+
+/* bloco com texto longo: no desktop a foto acompanha a altura da coluna de texto */
+@media (min-width: 821px) {
+  .condition-media--alta { align-self: stretch; }
+  .condition-media--alta .condition-img { height: 100%; aspect-ratio: auto; }
+}
