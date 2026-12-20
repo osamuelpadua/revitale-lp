@@ -372,3 +372,6 @@
 .links-page .lk-avatar-wrap { width: 104px; height: 104px; min-width: 104px; min-height: 104px; padding: 3px; background: #F4F1EA; border-color: rgba(189, 138, 82, 0.35); }
 .links-page .lk-avatar { width: 98px; height: 98px; min-width: 98px; min-height: 98px; }
 @media (max-width: 480px) { .links-page .lk-logo { width: min(200px, 64%); } }
+
+/* assinatura mais longa (Dra. Ana): mais larga para o nome ficar da mesma altura */
+.links-page .lk-logo--largo { width: min(300px, 88%); }

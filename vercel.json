@@ -6,10 +6,10 @@
       "has": [
         {
           "type": "host",
-          "value": "www.revitale-lp.vercel.app"
+          "value": "www.clinicarevitale.com.br"
         }
       ],
-      "destination": "https://revitale-lp.vercel.app/$1",
+      "destination": "https://clinicarevitale.com.br/$1",
       "permanent": true
     }
   ],
@@ -65,6 +65,14 @@
     {
       "source": "/bio/",
       "destination": "/links"
+    },
+    {
+      "source": "/ana/bio",
+      "destination": "/ana/links"
+    },
+    {
+      "source": "/ana/bio/",
+      "destination": "/ana/links"
     }
   ]
 }
