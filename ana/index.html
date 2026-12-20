@@ -42,7 +42,25 @@
 <body data-whatsapp="" data-wa-default="Olá! Vim pelo site da Revitale e gostaria de agendar uma avaliação com a Dra. Ana Beatriz.">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <div class="top-bar"></div>
+  <!-- ======================== NAVEGAÇÃO ======================== -->
+  <nav class="topnav" id="topnav" aria-label="Principal">
+    <div class="top-bar"></div>
+    <div class="topnav__inner">
+      <a href="/" class="topnav__brand" aria-label="Revitale Fisioterapia e Pilates, página inicial">
+        <img src="/img/logo.svg" width="1749" height="440" alt="Revitale Fisioterapia e Pilates">
+      </a>
+      <div class="topnav__links" id="topnav-links">
+        <a href="/">Tratamento da coluna</a>
+        <a href="/ana/" aria-current="page">Cardiorrespiratória</a>
+        <a href="/#pilates">Pilates</a>
+        <a href="#duvidas">Dúvidas</a>
+      </div>
+      <a href="#contato" class="topnav__cta" data-wa>Agendar avaliação</a>
+      <button class="topnav__toggle" type="button" aria-expanded="false" aria-controls="topnav-links" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
 
   <main id="conteudo">
   <!-- ======================== HERO ======================== -->
@@ -53,9 +71,7 @@
     </div>
 
     <div class="hero-inner">
-      <header class="hero-header">
-        <img src="../img/logo.svg" class="logo" width="1749" height="440" alt="Revitale Fisioterapia e Pilates">
-      </header>
+      <div class="hero-header" aria-hidden="true"></div>
 
       <div class="hero-content">
         <div class="hero-left">
@@ -1122,5 +1138,6 @@
     })();
   </script>
   <script src="../whatsapp.js"></script>
+  <script src="../nav.js"></script>
 </body>
 </html>
