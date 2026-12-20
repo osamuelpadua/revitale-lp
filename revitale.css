@@ -404,3 +404,22 @@ html { scroll-padding-top: 88px; }
 @media (prefers-reduced-motion: reduce) {
   .topnav, .topnav *, .topnav__links { transition: none !important; }
 }
+
+
+/* ===== Bloco de perfil: foto da mesma altura do texto no desktop =====
+   a coluna da foto estica até a altura do conteúdo, nunca menor que 4:5;
+   a foto preenche recortando as bordas, com o rosto no terço de cima */
+@media (min-width: 981px) {
+  .profile-inner { align-items: stretch; }
+  .profile-media { container-type: inline-size; align-self: stretch; }
+  .profile-image {
+    height: 100%;
+    min-height: 125cqw;
+    aspect-ratio: auto;
+    object-position: 50% 30%;
+  }
+  .profile-content { align-self: center; }
+}
+@media (min-width: 981px) and (max-width: 1200px) {
+  .profile-inner { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px; padding: 0 40px; }
+}
