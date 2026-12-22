@@ -1,6 +1,6 @@
 /* WhatsApp: cada página pode ter número e mensagem próprios em <body data-whatsapp="" data-wa-default="">.
    Número da clínica: troque o número aqui (só dígitos, com 55 e DDD). Vazio = os botões levam para a seção de contato. */
-window.REVITALE = { whatsapp: '559892090550', mensagem: 'Olá! Vim pelo site da Revitale e gostaria de agendar uma avaliação.' };
+window.REVITALE = { whatsapp: '5598988808081', mensagem: 'Olá! Vim pelo site da Revitale e gostaria de agendar uma avaliação.' };
 (function () {
   var cfg = window.REVITALE;
   var body = document.body.dataset;
